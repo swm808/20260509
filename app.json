@@ -1,0 +1,11 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#ff7b9f",
+    "navigationBarTitleText": "母亲节快乐",
+    "navigationBarTextStyle": "white"
+  }
+}

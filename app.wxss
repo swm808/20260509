@@ -1,0 +1,16 @@
+/** 全局样式 **/
+page {
+  background: linear-gradient(180deg, #ffe1ea 0%, #ffd8e2 100%);
+  color: #333;
+  min-height: 100vh;
+}
+.button {
+  border-radius: 24rpx;
+  background: linear-gradient(135deg, #f75d8e, #ff928d);
+  color: #fff;
+  text-align: center;
+  line-height: 72rpx;
+  font-size: 30rpx;
+  margin: 0 auto;
+  width: 70%;
+}
